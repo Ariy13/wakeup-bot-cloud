@@ -1,0 +1,6 @@
+.env
+seen.json
+bot.lock
+*.log
+node_modules/
+ОБЛАКО-*.txt
